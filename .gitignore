@@ -1,0 +1,86 @@
+# HADR Beacon App - Git Ignore
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Dependencies
+node_modules/
+*/node_modules/
+
+# iOS specific
+ios/build/
+ios/DerivedData/
+ios/*.xcworkspace/xcuserdata/
+ios/*.xcodeproj/xcuserdata/
+ios/*.xcodeproj/project.xcworkspace/xcuserdata/
+ios/Pods/
+ios/Podfile.lock
+
+# Android specific
+android/build/
+android/app/build/
+android/.gradle/
+android/local.properties
+android/keystore.properties
+android/app/release/
+
+# React Native (if used for shared components)
+*.jsbundle
+*.bundle
+
+# Testing
+coverage/
+*.lcov
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Security sensitive files
+*.p12
+*.mobileprovision
+keystore
+*.keystore
+*.jks
+
+# Documentation builds
+docs/build/
+
+# Compiled binaries
+*.apk
+*.ipa
+*.app
+
+# Package files
+*.tgz
+*.tar.gz
+*.zip
